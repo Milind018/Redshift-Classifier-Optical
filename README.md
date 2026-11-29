@@ -1,14 +1,14 @@
 # Redshift-Classifier (Optical)
 
 <!--[![Status of Build and Tests Workflow](https://github.com/aritraghsh09/GaMPEN/actions/workflows/main.yml/badge.svg)](https://github.com/aritraghsh09/GaMPEN/actions/workflows/main.yml)-->
-<!--[![Documentation Status](https://readthedocs.org/projects/gampen/badge/?version=latest)](https://redshift-classifier.readthedocs.io/en/latest/)-->
+[![Documentation Status](https://readthedocs.org/projects/redshift-classifier-optical/badge/?version=latest)](https://redshift-classifier-optical.readthedocs.io/en/latest/)
 [![R Version 4.3](https://img.shields.io/badge/R-4.3-blue)](https://cran.r-project.org/)
 [![Python Version 3.11](https://img.shields.io/badge/Python-3.8-blue)](https://www.python.org/downloads/)
 [![GitHub license](https://img.shields.io/github/license/Milind018/Redshift-Classifier-Optical)](https://github.com/Milind018/Redshift-Classifier-Optical/blob/main/LICENSE)
 [![image](https://img.shields.io/badge/code%20style-black-000000.svg)](https://github.com/psf/black)
-<!--[![Code DOI](https://zenodo.org/badge/841602738.svg)](https://doi.org/10.5281/zenodo.14704737)-->
+[![Code DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24662674.svg)](https://doi.org/10.5281/zenodo.24662674)
 <!--[![Publication DOI](https://img.shields.io/badge/publication%20doi-10.3847%2F1538--4357%2Fac7f9e-blue)](https://doi.org/10.3847/1538-4357/ac7f9e)-->
-<!--[![arXiv](https://img.shields.io/badge/arXiv-2408.08763-blue)](https://arxiv.org/abs/2408.08763)-->
+[![arXiv](https://img.shields.io/badge/arXiv-2512.13038-blue)](https://arxiv.org/abs/2512.13038)
 
 
 Redshift-Classifier (Optical) is a reliable ensemble machine learning (ML) framework developed to classify Optical gamma-ray bursts (GRBs) as high-redshift or low-redshift based on the desired redshift cutoff (user-defined). We have used all the GRB light-curve (LC) phases, mainly optical, as features to train and test the models. However, our model is developed to use any set of features based on the availability and user's interest.
@@ -17,8 +17,25 @@ This ML framework is developed to quickly identify if a GRB is a high-redshift o
 
 Our ML model is more reliable because we use an ensemble model (combining many ML algorithms in a single framework using SuperLearner) rather than traditional methods that use a single ML algorithm. This further increases the prediction accuracy.
 
+# Documentation
 
+The Redshift-Classifier (Optical) documentation, including installation instructions and a step-by-step guide to using the web app, is available in the [docs](docs/source) folder of this repository and is also hosted on [readthedocs.io](https://redshift-classifier-optical.readthedocs.io/en/latest/). If you run into issues while using the Redshift-Classifier (Optical) web app, please get in touch with us!
 
+# Publications
+
+Redshift-Classifier (Optical) was introduced in the following publication. Please cite it, together with the archived software ([doi:10.5281/zenodo.24662674](https://doi.org/10.5281/zenodo.24662674)), if you make use of the Redshift-Classifier (Optical) web app or some of the code herein.
+
+``` tex
+@misc{sarkar2025redshiftclassificationoptical,
+      title={Redshift Classification of Optical Gamma-Ray Bursts using Supervised Learning},
+      author={Milind Sarkar and Maria Giovanna Dainotti and Nikita S. Khatiya and Dhruv S. Bal and Malgorzata Bogdan and Ye Li and Agnieszka Pollo and Dieter H. Hartmann and Bing Zhang and Nissim Fraija and J. Xavier Prochaska},
+      year={2025},
+      eprint={2512.13038},
+      archivePrefix={arXiv},
+      primaryClass={astro-ph.HE},
+      url={https://arxiv.org/abs/2512.13038},
+}
+```
 
 Copyright 2025 Milind Sarkar, Maria Giovanna Dainotti, Nikita S. Khatiya, Dhruv S. Bal, Malgorzata Bogdan, Ye Li, Agnieszka Pollo, Dieter H. Hartmann, Bing Zhang, Nissim Fraija, J. Xavier Prochaska & contributors
 
