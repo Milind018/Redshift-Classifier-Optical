@@ -1,0 +1,65 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "Redshift Classification of Optical Gamma-Ray Bursts using Supervised Learning"
+version: "1.0.0"
+authors:
+  - family-names: Sarkar
+    given-names: "Milind"
+    orcid: "https://orcid.org/0009-0007-0050-9762"
+    affiliation: "Indian Institute of Science Education and Research (IISER) Mohali, India"
+  - family-names: Dainotti
+    given-names: "Maria Giovanna"
+    orcid: "https://orcid.org/0000-0003-4442-8546"
+    affiliation: "National Astronomical Observatory of Japan, Japan"
+  - family-names: Khatiya
+    given-names: "Nikita S."
+    orcid: "https://orcid.org/0009-0002-2068-3411"
+    affiliation: "Clemson University, USA"
+  - family-names: Bal
+    given-names: "Dhruv S."
+    orcid: "https://orcid.org/0009-0003-8022-8151"
+    affiliation: "Clemson University, USA"
+  - family-names: Bogdan
+    given-names: "Malgorzata"
+    orcid: "https://orcid.org/0000-0002-0657-4342"
+    affiliation: "University of Wroclaw, Poland"
+  - family-names: Li
+    given-names: "Ye"
+    orcid: "https://orcid.org/0000-0001-5931-2381"
+    affiliation: "Purple Mountain Observatory, Chinese Academy of Sciences, China"
+  - family-names: Pollo
+    given-names: "Agnieszka"
+    orcid: "https://orcid.org/0000-0003-3358-0665"
+    affiliation: "National Centre for Nuclear Research, Warsaw, Poland"
+  - family-names: Hartmann
+    given-names: "Dieter H."
+    orcid: "https://orcid.org/0000-0002-8028-0991"
+    affiliation: "Clemson University, USA"
+  - family-names: Zhang
+    given-names: "Bing"
+    orcid: "https://orcid.org/0000-0002-9725-2524"
+    affiliation: "Nevada Center for Astrophysics, University of Nevada, Las Vegas, USA"
+  - family-names: Fraija
+    given-names: "Nissim"
+    orcid: "https://orcid.org/0000-0002-0173-6453"
+    affiliation: "Instituto de Astronomia, Universidad Nacional Autonoma de Mexico, Mexico"
+  - family-names: Prochaska
+    given-names: "J. Xavier"
+    orcid: "https://orcid.org/0000-0002-7738-6875"
+    affiliation: "National Astronomical Observatory of Japan, Japan"
+license: GPL-3.0-only
+repository-code: "https://github.com/Milind018/Redshift-Classifier-Optical"
+abstract: >-
+  Redshift-Classifier (Optical) is an ensemble machine-learning framework and
+  web application that classifies long gamma-ray bursts with optical plateau
+  emission as high- or low-redshift at a user-defined redshift threshold. It
+  combines M-estimator outlier removal, MICE imputation of missing data, LASSO
+  feature selection, and a SuperLearner ensemble of classifiers. This is the
+  version of the software used in the article of the same title.
+keywords:
+  - gamma-ray bursts
+  - redshift
+  - classification
+  - machine learning
+  - SuperLearner
