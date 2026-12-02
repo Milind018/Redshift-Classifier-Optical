@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 type: software
-title: "Redshift Classification of Optical Gamma-Ray Bursts using Supervised Learning"
+title: "Data and Software for: Redshift Classification of Optical Gamma-Ray Bursts using Supervised Learning"
 version: "1.0.0"
 authors:
   - family-names: Sarkar
@@ -56,7 +56,8 @@ abstract: >-
   emission as high- or low-redshift at a user-defined redshift threshold. It
   combines M-estimator outlier removal, MICE imputation of missing data, LASSO
   feature selection, and a SuperLearner ensemble of classifiers. This is the
-  version of the software used in the article of the same title.
+  version of the software and data used in the article "Redshift Classification
+  of Optical Gamma-Ray Bursts using Supervised Learning".
 keywords:
   - gamma-ray bursts
   - redshift
